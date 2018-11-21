@@ -1,6 +1,7 @@
-0.1
+0.1.1
 (This article is not designed to be viewed in a web browser)
 
+LoveShell's own help system, all the (LoveShell-related) help you need straight from your terminal.
 Usage: HELP [topic]
 
 You can invoke it from the main prompt (the command needs to be uppercase), or the settings prompt (it doesn't need to be uppercase and has an alternative name: "get help").
