@@ -1,4 +1,4 @@
-0.1
+0.1.1
 (This article is not designed to be viewed in a web browser)
 
 LoveShell (and other LoveX apps) store their shared color schemes in the ~/.config/Love/schemes.conf file.
@@ -10,7 +10,7 @@ There are two ways to modify and create color schemes.
 2. You can also edit the file directly by hand using your favorite text editor, for example:
 vim ~/.config/Love/schemes.conf
 
-We use hexadecimal color codes to express colors in the schemes, for example, #{"#FF0000".colorize(:red)} is red.
+We use hexadecimal color codes to express colors in the schemes, for example, "#FF0000" is red.
 The syntax of each scheme is as follows:
 
 scheme_name: {
